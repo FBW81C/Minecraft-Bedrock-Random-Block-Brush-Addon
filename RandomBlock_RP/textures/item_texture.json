@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "random_block_brush_fbw81c",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "rbt_random_brush": {
+      "textures": "textures/items/random_brush"
+    }
+  }
+}

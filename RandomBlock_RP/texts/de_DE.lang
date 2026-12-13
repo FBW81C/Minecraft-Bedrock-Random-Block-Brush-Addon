@@ -1,0 +1,62 @@
+pack.name=Zufallspinsel von FBW81C (Ressourcen)
+pack.description=Verwandelt Blöcke zufällig in eine eigene Blockauswahl – z. B. für Trampelpfade. Ein Addon von FBW81C.
+
+item.rbt:random_brush.name=Zufallspinsel
+
+rbt.menu.title=Zufallspinsel
+rbt.menu.not_configured=§7Dieser Pinsel ist noch nicht eingerichtet.
+rbt.menu.radius=§7Radius: §f%s
+rbt.menu.surface_only=§7Nur Oberfläche: §f%s
+rbt.menu.edit=Diesen Pinsel bearbeiten
+rbt.menu.setup=Diesen Pinsel einrichten
+rbt.menu.new=Neuen Pinsel erstellen
+rbt.menu.undo=Rückgängig (%s)
+rbt.menu.help=Hilfe
+rbt.yes=ja
+rbt.no=nein
+rbt.ok=OK
+rbt.close=Schließen
+
+rbt.edit.title_setup=Pinsel einrichten
+rbt.edit.title_new=Neuer Pinsel
+rbt.edit.name=Name des Pinsels (optional)
+rbt.edit.name_placeholder=z. B. Trampelpfad
+rbt.edit.preset=Vorlage
+rbt.edit.preset_custom=Eigene Liste (Textfeld unten)
+rbt.edit.blocks=Blöcke, mit Komma getrennt. Häufigkeit mit *Zahl, z. B. granite*3. „minecraft:“ kann weggelassen werden.
+rbt.edit.radius=Radius (0 = nur ein Block)
+rbt.edit.surface=Nur Oberfläche ersetzen (bei Radius > 0)
+rbt.edit.save=Speichern
+
+rbt.preset.path=Trampelpfad
+rbt.preset.stone=Stein-Mix
+rbt.preset.gravel=Kiesweg
+rbt.preset.forest=Waldboden
+rbt.preset.sand=Sandweg
+rbt.preset.bricks=Alte Steinziegel
+
+rbt.error.title=Keine gültigen Blöcke
+rbt.error.body=Es wurde kein gültiger Block gefunden.
+rbt.error.unknown=§cUnbekannt: %s
+rbt.error.example=§rBeispiel: granite, coarse_dirt*2, packed_mud
+
+rbt.msg.saved=§aPinsel „%s§a“ gespeichert.
+rbt.msg.received=§aNeuen Pinsel „%s§a“ erhalten.
+rbt.msg.inv_full=§eInventar voll – der Pinsel „%s§e“ liegt vor dir.
+rbt.msg.ignored=§eIgnoriert (unbekannte Blöcke): %s
+rbt.msg.nothing_undo=§cNichts zum Rückgängigmachen.
+rbt.msg.undone=§a%s Block/Blöcke wiederhergestellt.
+rbt.msg.setup_first=§eRichte den Pinsel zuerst ein.
+
+rbt.help.title=Hilfe
+rbt.help.use_h=§eBenutzen (Rechtsklick) auf einen Block
+rbt.help.use=Verwandelt den Block in einen zufälligen Block aus der Liste. Mit Radius > 0 wird ein runder Bereich in der Ebene der angeklickten Seite umgewandelt.
+rbt.help.menu_h=§eSchleichen + Benutzen
+rbt.help.menu=Öffnet dieses Menü.
+rbt.help.weight_h=§eHäufigkeit
+rbt.help.weight=„granite*3, coarse_dirt“ bedeutet: Granit kommt dreimal so oft vor wie grobe Erde.
+rbt.help.multi_h=§eMehrere Pinsel
+rbt.help.multi=Jeder Pinsel merkt sich seine eigene Liste. Über „Neuen Pinsel erstellen“ kannst du beliebig viele anlegen.
+rbt.help.undo_h=§eRückgängig
+rbt.help.undo=Die letzten 20 Aktionen können über das Menü zurückgenommen werden (bis die Welt neu geladen wird).
+rbt.help.credits=§8Zufallspinsel – ein Addon von FBW81C

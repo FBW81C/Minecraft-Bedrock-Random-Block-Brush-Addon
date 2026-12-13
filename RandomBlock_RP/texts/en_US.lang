@@ -1,0 +1,62 @@
+pack.name=Random Block Brush by FBW81C (Resources)
+pack.description=Randomly turns blocks into your own block selection – great for natural paths. An add-on by FBW81C.
+
+item.rbt:random_brush.name=Random Block Brush
+
+rbt.menu.title=Random Block Brush
+rbt.menu.not_configured=§7This brush has not been set up yet.
+rbt.menu.radius=§7Radius: §f%s
+rbt.menu.surface_only=§7Surface only: §f%s
+rbt.menu.edit=Edit this brush
+rbt.menu.setup=Set up this brush
+rbt.menu.new=Create new brush
+rbt.menu.undo=Undo (%s)
+rbt.menu.help=Help
+rbt.yes=yes
+rbt.no=no
+rbt.ok=OK
+rbt.close=Close
+
+rbt.edit.title_setup=Set up brush
+rbt.edit.title_new=New brush
+rbt.edit.name=Brush name (optional)
+rbt.edit.name_placeholder=e.g. Dirt Path
+rbt.edit.preset=Preset
+rbt.edit.preset_custom=Custom list (text field below)
+rbt.edit.blocks=Blocks, separated by commas. Set frequency with *number, e.g. granite*3. "minecraft:" can be left out.
+rbt.edit.radius=Radius (0 = single block)
+rbt.edit.surface=Replace surface only (when radius > 0)
+rbt.edit.save=Save
+
+rbt.preset.path=Dirt Path
+rbt.preset.stone=Stone Mix
+rbt.preset.gravel=Gravel Path
+rbt.preset.forest=Forest Floor
+rbt.preset.sand=Sand Path
+rbt.preset.bricks=Old Stone Bricks
+
+rbt.error.title=No valid blocks
+rbt.error.body=No valid block was found.
+rbt.error.unknown=§cUnknown: %s
+rbt.error.example=§rExample: granite, coarse_dirt*2, packed_mud
+
+rbt.msg.saved=§aBrush "%s§a" saved.
+rbt.msg.received=§aYou received the new brush "%s§a".
+rbt.msg.inv_full=§eInventory full – the brush "%s§e" was dropped in front of you.
+rbt.msg.ignored=§eIgnored (unknown blocks): %s
+rbt.msg.nothing_undo=§cNothing to undo.
+rbt.msg.undone=§a%s block(s) restored.
+rbt.msg.setup_first=§eSet up the brush first.
+
+rbt.help.title=Help
+rbt.help.use_h=§eUse (right-click) on a block
+rbt.help.use=Turns the block into a random block from the list. With a radius above 0, a round area in the plane of the clicked side is changed.
+rbt.help.menu_h=§eSneak + Use
+rbt.help.menu=Opens this menu.
+rbt.help.weight_h=§eFrequency
+rbt.help.weight="granite*3, coarse_dirt" means: granite appears three times as often as coarse dirt.
+rbt.help.multi_h=§eMultiple brushes
+rbt.help.multi=Every brush remembers its own list. Use "Create new brush" to make as many as you like.
+rbt.help.undo_h=§eUndo
+rbt.help.undo=The last 20 actions can be undone from the menu (until the world is reloaded).
+rbt.help.credits=§8Random Block Brush – an add-on by FBW81C
